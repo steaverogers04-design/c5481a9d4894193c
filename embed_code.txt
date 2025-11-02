@@ -1,0 +1,8 @@
+Video URL:
+https://steaverogers04-design.github.io/player/?list=https://raw.githubusercontent.com/steaverogers04-design/c5481a9d4894193c/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://steaverogers04-design.github.io/player/?list=https://raw.githubusercontent.com/steaverogers04-design/c5481a9d4894193c/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/x87q4sm6/Toonworld4all-Pokemon-S18-E14-The-future-is-now-thanks-to-determination-720p-HD-JIO-WEB-DL-Multi-Aud.jpg
